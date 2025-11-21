@@ -1,5 +1,5 @@
 {
-  "name": "@vizioz/teamwork-mcp",
+  "name": "@iflow-mcp/teamwork-mcp",
   "version": "0.1.16-alpha",
   "description": "MCP server to connect to the Teamwork.com API",
   "type": "module",
